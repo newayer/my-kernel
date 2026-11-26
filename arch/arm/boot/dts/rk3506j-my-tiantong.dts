@@ -31,7 +31,7 @@
 
 		cp_led: cp-led {
 			label = "cp_led";
-			gpios = <&gpio1 RK_PC6 GPIO_ACTIVE_HIGH>;
+			gpios = <&gpio1 RK_PC7 GPIO_ACTIVE_HIGH>;
 			linux,default-trigger = "none";
 			default-state = "off";
 		};
