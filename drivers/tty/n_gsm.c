@@ -2179,7 +2179,7 @@ static void gsm_queue(struct gsm_mux *gsm)
 		gsm->bad_fcs++;
 		if (debug & DBG_DATA)
 			pr_debug("BAD FCS %02x\n", gsm->fcs);
-		return;
+		// return;
 	}
 	address = gsm->address >> 1;
 	if (address >= NUM_DLCI)
@@ -2218,6 +2218,7 @@ static void gsm_queue(struct gsm_mux *gsm)
 		gsm_response(gsm, address, UA|PF);
 		gsm_dlci_close(dlci);
 		break;
+	case UA:
 	case UA|PF:
 		if (cr == 0 || dlci == NULL)
 			break;
