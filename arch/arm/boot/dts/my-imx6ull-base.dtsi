@@ -77,7 +77,7 @@
 	pinctrl-0 = <&pinctrl_enet1>;
 	phy-mode = "rmii";
 	phy-handle = <&ethphy0>;
-	status = "okay";
+	status = "disabled";
 
 	mdio {
 		#address-cells = <1>;
@@ -112,46 +112,6 @@
 };
 
 &iomuxc {
-	pinctrl-names = "default";
-	pinctrl-0 = <&pinctrl_hog_1>;
-
-	pinctrl_hog_1: hoggrp-1 {
-		fsl,pins = <MX6UL_PAD_UART1_RTS_B__GPIO1_IO19 0x17059
-			    MX6UL_PAD_GPIO1_IO05__USDHC1_VSELECT 0x17059
-			    MX6UL_PAD_LCD_ENABLE__GPIO3_IO01 0x17059 /* TTL_OUT0 */
-			    MX6UL_PAD_JTAG_MOD__GPIO1_IO10 0x17059 /* TTL_OUT1 */
-			    MX6UL_PAD_GPIO1_IO04__GPIO1_IO04 0x17059 /* TTL_OUT2 */
-			    MX6UL_PAD_CSI_DATA04__GPIO4_IO25 0x17059 /* TTL_OUT3 */
-			    MX6UL_PAD_CSI_DATA05__GPIO4_IO26 0x17059 /* TTL_OUT4 */
-			    MX6UL_PAD_CSI_DATA00__GPIO4_IO21 0x17059 /* TTL_OUT5 */
-			    MX6UL_PAD_CSI_DATA01__GPIO4_IO22 0x17059 /* TTL_OUT6 */
-			    MX6UL_PAD_CSI_HSYNC__GPIO4_IO20 0x17059 /* TTL_OUT7 */
-			    MX6UL_PAD_CSI_DATA02__GPIO4_IO23 0x17059 /* TTL_OUT8 */
-			    MX6UL_PAD_CSI_DATA03__GPIO4_IO24 0x17059 /* TTL_OUT9 */
-			    MX6UL_PAD_CSI_DATA06__GPIO4_IO27 0x17059 /* TTL_IN0 */
-			    MX6UL_PAD_CSI_DATA07__GPIO4_IO28 0x17059 /* TTL_IN1 */
-			    MX6UL_PAD_SNVS_TAMPER9__GPIO5_IO09 0x17059 /* TTL_IN2 */
-			    MX6UL_PAD_SNVS_TAMPER5__GPIO5_IO05 0x17059 /* TTL_IN3 */
-			    MX6UL_PAD_SNVS_TAMPER8__GPIO5_IO08 0x17059 /* TTL_IN4 */
-			    MX6UL_PAD_SNVS_TAMPER4__GPIO5_IO04 0x17059 /* TTL_IN5 */
-			    MX6UL_PAD_SNVS_TAMPER3__GPIO5_IO03 0x17059 /* TTL_IN6 */
-			    MX6UL_PAD_SNVS_TAMPER7__GPIO5_IO07 0x17059 /* TTL_IN7 */
-			    MX6UL_PAD_SNVS_TAMPER2__GPIO5_IO02 0x17059 /* TTL_IN8 */
-			    MX6UL_PAD_SNVS_TAMPER6__GPIO5_IO06 0x17059 /* TTL_IN9 */
-			    MX6UL_PAD_GPIO1_IO09__GPIO1_IO09 0x17059 /* TTL_IN10 */
-			    MX6UL_PAD_GPIO1_IO08__GPIO1_IO08 0x17059 /* TTL_IN11 */
-			    MX6UL_PAD_UART2_RTS_B__GPIO1_IO23 0x17059 /* TTL_IN12 */
-			    MX6UL_PAD_UART2_CTS_B__GPIO1_IO22 0x17059 /* TTL_IN13 */
-			    MX6UL_PAD_UART3_RTS_B__GPIO1_IO27 0x17059 /* TTL_IN14 */
-			    MX6UL_PAD_UART3_CTS_B__GPIO1_IO26 0x17059 /* TTL_IN15 */
-			    MX6UL_PAD_ENET2_RX_DATA0__GPIO2_IO08 0x17059 /* TTL_IN16 */
-			    MX6UL_PAD_ENET2_RX_DATA1__GPIO2_IO09 0x17059 /* TTL_IN17 */
-			    MX6UL_PAD_LCD_HSYNC__GPIO3_IO02 0x17059 /* TTL_IN18 */
-			    MX6UL_PAD_LCD_VSYNC__GPIO3_IO03 0x17059 /* TTL_IN19 */
-			    MX6UL_PAD_LCD_CLK__GPIO3_IO00 0x17059 /* TTL_IN20 */
-			    MX6UL_PAD_LCD_RESET__GPIO3_IO04 0x17059 /* TTL_IN21 */>;
-	};
-
 	pinctrl_dvfs: dvfsgrp {
 		fsl,pins = <MX6UL_PAD_SNVS_TAMPER3__GPIO5_IO03 0x79>;
 	};
@@ -365,44 +325,44 @@
 &uart2 {
 	pinctrl-names = "default";
 	pinctrl-0 = <&pinctrl_uart2>;
-	status = "okay";
+	status = "disabled";
 };
 
 &uart3 {
 	pinctrl-names = "default";
 	pinctrl-0 = <&pinctrl_uart3>;
-	status = "okay";
+	status = "disabled";
 };
 
 &uart4 {
 	pinctrl-names = "default";
 	pinctrl-0 = <&pinctrl_uart4>;
-	status = "okay";
+	status = "disabled";
 };
 
 &uart5 {
 	pinctrl-names = "default";
 	pinctrl-0 = <&pinctrl_uart5>;
-	status = "okay";
+	status = "disabled";
 };
 
 &uart6 {
 	pinctrl-names = "default";
 	pinctrl-0 = <&pinctrl_uart6>;
-	status = "okay";
+	status = "disabled";
 };
 
 &uart7 {
 	pinctrl-names = "default";
 	pinctrl-0 = <&pinctrl_uart7>;
 	fsl,dte-mode;
-	status = "okay";
+	status = "disabled";
 };
 
 &uart8 {
 	pinctrl-names = "default";
 	pinctrl-0 = <&pinctrl_uart8>;
-	status = "okay";
+	status = "disabled";
 };
 
 &usbotg1 {
@@ -412,13 +372,13 @@
 	srp-disable;
 	hnp-disable;
 	adp-disable;
-	status = "okay";
+	status = "disabled";
 };
 
 &usbotg2 {
 	dr_mode = "host";
 	disable-over-current;
-	status = "okay";
+	status = "disabled";
 };
 
 &usbphy1 {
@@ -438,7 +398,7 @@
 	keep-power-in-suspend;
 	enable-sdio-wakeup;
 	vmmc-supply = <&reg_sd1_vmmc>;
-	status = "okay";
+	status = "disabled";
 };
 
 &usdhc2 {

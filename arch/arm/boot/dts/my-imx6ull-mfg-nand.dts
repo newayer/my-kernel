@@ -4,7 +4,7 @@
 
 /dts-v1/;
 
-#include "my-imx6ull-base.dtsi"
+#include "my-imx6ull-mfg.dtsi"
 
 / {
 	model = "Tronlong i.MX6ULL Core Board (NAND)";
